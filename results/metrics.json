@@ -1,0 +1,136 @@
+{
+  "generated_utc": "2026-12-15 10:58",
+  "data": "Yahoo Finance, NIFTY 50 index (^NSEI), daily closes",
+  "data_from": "2008-01-02",
+  "data_to": "2026-12-15",
+  "forecast_from": "2012-01-03",
+  "forecast_days": 3671,
+  "accuracy": {
+    "Rolling 22-day": {
+      "qlike": 0.8100755242266753,
+      "rmse": 4.251493019501692,
+      "dm_vs_gjr": 4.029919600059587
+    },
+    "EWMA (0.94)": {
+      "qlike": 0.7892830928039338,
+      "rmse": 4.144439816324483,
+      "dm_vs_gjr": 2.9480744270476027
+    },
+    "GARCH(1,1)-t": {
+      "qlike": 0.7726578990415024,
+      "rmse": 4.105260339407387,
+      "dm_vs_gjr": 1.8686534177465495
+    },
+    "GJR-GARCH(1,1)-t": {
+      "qlike": 0.7536616442022568,
+      "rmse": 4.070959837294723,
+      "dm_vs_gjr": null
+    }
+  },
+  "var_backtests": [
+    {
+      "level": "99%",
+      "model": "Historical simulation (500d)",
+      "days": 3421,
+      "exceptions": 41,
+      "expected": 34.2,
+      "rate": 0.011984799766150248,
+      "kupiec_p": 0.257888701643304,
+      "christoffersen_p": 0.0012703021326339193,
+      "exceptions_2020": 12,
+      "avg_var": 2.653684026487795
+    },
+    {
+      "level": "99%",
+      "model": "Normal, EWMA",
+      "days": 3421,
+      "exceptions": 68,
+      "expected": 34.2,
+      "rate": 0.019877228880444315,
+      "kupiec_p": 3.096051093665461e-07,
+      "christoffersen_p": 0.7463722019366675,
+      "exceptions_2020": 13,
+      "avg_var": 2.1290031719528875
+    },
+    {
+      "level": "99%",
+      "model": "Student-t, GJR-GARCH",
+      "days": 3421,
+      "exceptions": 37,
+      "expected": 34.2,
+      "rate": 0.010815551008477054,
+      "kupiec_p": 0.6360898155666814,
+      "christoffersen_p": 0.36831043458328827,
+      "exceptions_2020": 11,
+      "avg_var": 2.4296511686434057
+    },
+    {
+      "level": "99%",
+      "model": "Filtered historical simulation",
+      "days": 3421,
+      "exceptions": 44,
+      "expected": 34.2,
+      "rate": 0.012861736334405145,
+      "kupiec_p": 0.10717231041135108,
+      "christoffersen_p": 0.28418813313583846,
+      "exceptions_2020": 11,
+      "avg_var": 2.3825068087500036
+    },
+    {
+      "level": "95%",
+      "model": "Historical simulation (500d)",
+      "days": 3421,
+      "exceptions": 176,
+      "expected": 171.1,
+      "rate": 0.05144694533762058,
+      "kupiec_p": 0.6990819983374634,
+      "christoffersen_p": 0.011999327337265669,
+      "exceptions_2020": 26,
+      "avg_var": 1.5189607520226884
+    },
+    {
+      "level": "95%",
+      "model": "Normal, EWMA",
+      "days": 3421,
+      "exceptions": 199,
+      "expected": 171.1,
+      "rate": 0.05817012569424145,
+      "kupiec_p": 0.03238625431786585,
+      "christoffersen_p": 0.6630299444729357,
+      "exceptions_2020": 17,
+      "avg_var": 1.5053202611074397
+    },
+    {
+      "level": "95%",
+      "model": "Student-t, GJR-GARCH",
+      "days": 3421,
+      "exceptions": 165,
+      "expected": 171.1,
+      "rate": 0.04823151125401929,
+      "kupiec_p": 0.6331516239707109,
+      "christoffersen_p": 0.2820343693064729,
+      "exceptions_2020": 20,
+      "avg_var": 1.5586690595532422
+    },
+    {
+      "level": "95%",
+      "model": "Filtered historical simulation",
+      "days": 3421,
+      "exceptions": 176,
+      "expected": 171.1,
+      "rate": 0.05144694533762058,
+      "kupiec_p": 0.6990819983374634,
+      "christoffersen_p": 0.3237300229470069,
+      "exceptions_2020": 20,
+      "avg_var": 1.5027543607429457
+    }
+  ],
+  "gjr_params_latest": {
+    "mu": 0.0514,
+    "omega": 0.0205,
+    "alpha[1]": 0.0105,
+    "gamma[1]": 0.1324,
+    "beta[1]": 0.9046,
+    "nu": 7.6767
+  }
+}
